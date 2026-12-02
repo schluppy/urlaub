@@ -1,0 +1,20 @@
+# Text immer mit LF im Repo und im Arbeitsverzeichnis, egal ob Windows-Git oder WSL-Git.
+* text=auto eol=lf
+
+# Ausnahmen: Windows-Skripte brauchen CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binärdateien nie anfassen.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.pdf  binary
+*.zip  binary
+*.gz   binary
+*.stl  binary
+*.3mf  binary
+*.apk  binary
